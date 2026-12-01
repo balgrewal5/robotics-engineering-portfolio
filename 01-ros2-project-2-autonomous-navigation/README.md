@@ -6,7 +6,7 @@ An autonomous navigation system integrating ROS 2 Jazzy, SLAM Toolbox, AMCL and 
 
 The robot maps its environment, estimates its position, plans collision-aware paths and autonomously navigates to user-defined destinations.
 
-![Autonomous Navigation in RViz2](nav2_costmaps.png)
+![Autonomous Navigation in RViz2](media/nav2_costmaps.png)
 
 *Nav2 global and local costmaps with AMCL localisation.*
 
@@ -75,7 +75,7 @@ flowchart TD
 
 SLAM Toolbox was used to generate a 2D occupancy grid map using LiDAR measurements and wheel odometry.
 
-![SLAM Occupancy Map](slam_occupancy_map.png)
+![SLAM Occupancy Map](media/slam_occupancy_map.png)
 
 | Map Parameter | Value |
 |---|---|
@@ -90,7 +90,7 @@ The saved map provides the reference environment for AMCL localisation and auton
 
 Adaptive Monte Carlo Localisation (AMCL) estimates the robot's position and orientation within the saved map using LiDAR, odometry and particle filtering.
 
-![AMCL Localisation](amcl_localisation_lidar_alignment.png)
+![AMCL Localisation](media/amcl_localisation_lidar_alignment.png)
 
 **Key implementation details:**
 - Particle filter-based pose estimation.
@@ -124,7 +124,7 @@ The navigation system was tested in a simulated indoor environment containing wa
 
 **Repeatability:** 3/3 successful consecutive navigation trials in one test session.
 
-![Successful Navigation](successful_nav2_completion.png)
+![Successful Navigation](media/successful_nav2_completion.png)
 
 *Nav2 controller confirming successful goal completion.*
 
