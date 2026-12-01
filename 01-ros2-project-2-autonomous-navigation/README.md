@@ -8,7 +8,7 @@ The robot maps its environment, estimates its position, plans collision-aware pa
 
 ![Autonomous Navigation in RViz2](nav2_costmaps.png)
 
-*Autonomous navigation with LiDAR localisation, global path planning and obstacle costmaps.*
+*Nav2 global and local costmaps with AMCL localisation.*
 
 ## Key Features
 
