@@ -26,6 +26,18 @@ ros2 service call /reset_warning_threshold std_srvs/srv/Trigger
 
 ---
 
+### ROS 2 Project 2 — Autonomous Mobile Robot Navigation
+
+**ROS 2 Jazzy · SLAM Toolbox · AMCL · Nav2 · TF2 · Gazebo**
+
+Integrated an autonomous navigation system featuring LiDAR mapping, AMCL localisation, collision-aware path planning and obstacle avoidance.
+
+![Autonomous Navigation](01-ros2-project-2-autonomous-navigation/media/nav2_costmaps.png)
+
+[View Project →](./01-ros2-project-2-autonomous-navigation)
+
+---
+
 ## Robotics & Automation Projects
 
 ### 1. Encoder-Feedback Differential-Drive Mobile Robot
