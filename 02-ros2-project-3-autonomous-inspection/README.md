@@ -1,5 +1,6 @@
 
 # Autonomous Inspection Robot — C++ ROS 2 Mission Management & Fault Handling
+[![Inspection Robot CI](https://github.com/balgrewal5/robotics-engineering-portfolio/actions/workflows/inspection_ci.yml/badge.svg)](https://github.com/balgrewal5/robotics-engineering-portfolio/actions/workflows/inspection_ci.yml)
 
 ![Autonomous Navigation](media/autonomous_navigation.png)
 
