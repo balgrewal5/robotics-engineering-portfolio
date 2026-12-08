@@ -38,6 +38,24 @@ Integrated an autonomous navigation system featuring LiDAR mapping, AMCL localis
 
 ---
 
+### ROS 2 Project 3 — Autonomous Inspection Robot
+**ROS 2 Jazzy, C++17, Nav2, AMCL, Gazebo, GoogleTest, Docker and GitHub Actions**
+
+Autonomous mobile inspection robot featuring a custom C++ mission manager, finite state machine, autonomous waypoint sequencing, LiDAR watchdog monitoring and controlled fault recovery.
+
+![Autonomous Inspection Robot](02-ros2-project-3-autonomous-inspection/media/gazebo_environment.png)
+
+**Key achievements:**
+- Successful autonomous three-waypoint inspection mission
+- Sensor failure detection and navigation cancellation
+- Controlled fault recovery
+- Automated CSV inspection logging
+- 11/11 automated unit tests passed
+
+[View Full Project](02-ros2-project-3-autonomous-inspection/)
+
+---
+
 ## Robotics & Automation Projects
 
 ### 1. Encoder-Feedback Differential-Drive Mobile Robot
