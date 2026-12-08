@@ -1,0 +1,23 @@
+name: Inspection Robot CI
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Build Docker image
+        run: |
+          docker build -t inspection_robot \
+          02-ros2-project-3-autonomous-inspection/inspection_robot
+
+      - name: Run automated tests
+        run: docker run --rm inspection_robot
