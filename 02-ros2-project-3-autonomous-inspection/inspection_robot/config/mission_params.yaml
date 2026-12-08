@@ -1,0 +1,16 @@
+mission_manager:
+  ros__parameters:
+    use_sim_time: true
+
+    inspection_duration: 2.0
+    sensor_timeout: 2.0
+    navigation_timeout: 180.0
+    odom_timeout: 2.0
+
+    log_file: "inspection_log.csv"
+
+    waypoints: [
+      1.48, -0.07, 0.0,
+      2.57, -0.02, 0.0,
+      1.91, -1.35, 0.0
+    ]

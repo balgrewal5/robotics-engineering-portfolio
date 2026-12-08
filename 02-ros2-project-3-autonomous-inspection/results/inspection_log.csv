@@ -1,0 +1,4 @@
+ros_time_s,waypoint,target_x,target_y,robot_x,robot_y,inspection,status
+238.576,1,1.480,-0.070,1.156,-0.079,SIMULATED,COMPLETE
+243.379,2,2.570,-0.020,2.206,-0.051,SIMULATED,COMPLETE
+261.400,3,1.910,-1.350,1.921,-1.346,SIMULATED,COMPLETE
